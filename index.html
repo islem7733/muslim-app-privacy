@@ -1,28 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Muslim App</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-      color: #222;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Muslim App | سياسة الخصوصية – تطبيق المسلم</title>
+<meta name="description" content="Privacy policy for Muslim App (com.islem.muslimapp) in English and Arabic. سياسة الخصوصية لتطبيق المسلم بالعربية والإنجليزية.">
+<style>
+  :root{
+    --bg:#f6f7f2; --surface:#ffffff; --text:#1b2420; --muted:#55645c;
+    --line:#d9dfd5; --green:#0f5a43; --gold:#9a6f17; --head-text:#f6f1e1;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d1612; --surface:#14211b; --text:#e6ece7; --muted:#9db0a5;
+      --line:#274034; --green:#58c39a; --gold:#d6b25a; --head-text:#f6f1e1;
     }
-    h1 { margin-bottom: 16px; }
-  </style>
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Naskh Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;
+  }
+  header{
+    background:linear-gradient(160deg,#0b3d2e,#115f46);
+    color:var(--head-text); padding:36px 20px 28px; text-align:center;
+  }
+  header h1{margin:0 0 4px; font-size:1.7rem; font-weight:700}
+  header p{margin:0; opacity:.85; font-size:.95rem}
+  nav{display:flex; gap:12px; justify-content:center; margin-top:18px; flex-wrap:wrap}
+  nav a{
+    color:var(--head-text); text-decoration:none; padding:6px 16px;
+    border:1px solid rgba(246,241,225,.45); border-radius:999px; font-size:.95rem;
+  }
+  nav a:hover,nav a:focus-visible{background:rgba(246,241,225,.14); outline:none}
+  main{max-width:760px; margin:0 auto; padding:8px 20px 56px}
+  section.lang{padding-top:32px}
+  section.lang + section.lang{margin-top:24px; border-top:2px solid var(--line)}
+  h2{font-size:1.45rem; margin:0 0 6px; color:var(--green)}
+  h3{font-size:1.1rem; margin:28px 0 6px}
+  p,li{max-width:70ch}
+  .updated{color:var(--muted); font-size:.9rem; margin:0 0 16px}
+  .summary{
+    background:var(--surface); border:1px solid var(--line);
+    border-inline-start:4px solid var(--gold); border-radius:8px; padding:14px 18px; margin:16px 0;
+  }
+  .summary p{margin:.3rem 0}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--surface)}
+  table{border-collapse:collapse; width:100%; min-width:560px; font-size:.93rem}
+  th,td{padding:10px 12px; text-align:start; vertical-align:top; border-bottom:1px solid var(--line)}
+  th{background:rgba(15,90,67,.08); font-weight:600}
+  tr:last-child td{border-bottom:0}
+  code{font-size:.9em; background:rgba(127,127,127,.15); padding:1px 5px; border-radius:4px}
+  a{color:var(--green)}
+  a:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+  [dir="rtl"] ul{padding-inline-start:1.3rem}
+  footer{text-align:center; color:var(--muted); font-size:.85rem; padding:0 20px 36px}
+</style>
 </head>
 <body>
-  <h1>Privacy Policy for Muslim App</h1>
-  <p><strong>Muslim App</strong> (<code>com.islem.muslimapp</code>) respects your privacy.</p>
-  <ul>
-    <li><strong>Location Data:</strong> The app may request access to approximate or precise location (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>) to calculate prayer times and determine the Qibla direction based on your area. Location data is used for app functionality and is not sold to third parties.</li>
-    <li><strong>Internet &amp; Vibration:</strong> The app uses network access (<code>INTERNET</code>) for online features/content when available and device vibration (<code>VIBRATE</code>) for tactile feedback or alerts.</li>
-    <li><strong>Data Sharing &amp; Retention:</strong> Any preferences or local data stored on your device remain under your control. If you have questions about this policy, contact the developer at: islemconsole@gmail.com</li>
-  </ul>
+
+<header>
+  <h1>Muslim App &nbsp;·&nbsp; تطبيق المسلم</h1>
+  <p>Privacy Policy &nbsp;|&nbsp; سياسة الخصوصية</p>
+  <nav aria-label="Language">
+    <a href="#en">English</a>
+    <a href="#ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ======================= ENGLISH ======================= -->
+<section class="lang" id="en" lang="en" dir="ltr">
+  <h2>Privacy Policy</h2>
+  <p class="updated">Last updated: December 15, 2026</p>
+
+  <p><strong>Muslim App</strong> (package <code>com.islem.muslimapp</code>) is developed by Islem Badi ("we", "the developer"). This policy explains what the app does with your information.</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> there is no account with us, no ads, no analytics, and we do not sell your data. We do not run a server that stores your information. Your settings and progress stay on your device. Some features contact third-party services directly from your device, as listed below.</p>
+  </div>
+
+  <h3>Information on your device</h3>
+  <p>The app stores the following on your device only: your name and profile choices, your city and location settings, tasbih counters, your Quran reading bookmark, and your adhkar and prayer progress. We do not receive this information. Clearing the app's data or uninstalling the app removes it.</p>
+
+  <h3>Location</h3>
+  <p>If you allow it, the app uses your device's approximate or precise location (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>) to calculate prayer times and show the Qibla direction. Your coordinates are used on your device and are sent to the services in the table below to get prayer times and your city name. If you decline, you can enter a city instead. If your device location is unavailable, the app may estimate your area from your IP address using the services listed.</p>
+
+  <h3>Third-party services the app contacts</h3>
+  <p>These services receive the information shown when the related feature is used. Each one handles it under its own privacy policy.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Service</th><th>What it receives</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Aladhan (api.aladhan.com)</td><td>Your coordinates</td><td>Prayer times</td></tr>
+        <tr><td>timesprayer.com</td><td>Your city name</td><td>Prayer times</td></tr>
+        <tr><td>OpenStreetMap Nominatim</td><td>Your coordinates, or a city name you type</td><td>Finding your city name and locating a city</td></tr>
+        <tr><td>Open-Meteo Geocoding</td><td>A city name you type</td><td>City search</td></tr>
+        <tr><td>ipwho.is, ipapi.co</td><td>Your IP address</td><td>Approximate location when device location is unavailable</td></tr>
+        <tr><td>allorigins.win, codetabs.com</td><td>The address being requested and your IP address</td><td>Relay used when a direct request fails</td></tr>
+        <tr><td>Google Gemini API</td><td>The messages you send to the Noor assistant</td><td>Generating the assistant's replies</td></tr>
+        <tr><td>Google Sign-In (optional)</td><td>Your Google sign-in</td><td>Filling in your name during setup</td></tr>
+        <tr><td>alquran.cloud, mp3quran.net, cdn.islamic.network</td><td>The surah or reciter you request, and your IP address</td><td>Quran text and audio</td></tr>
+        <tr><td>Google Fonts, jsDelivr</td><td>Your IP address</td><td>Fonts and code libraries</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Please do not type sensitive personal information into the Noor assistant, because your messages are sent to Google to produce a reply. We do not store those messages on a server of ours.</p>
+  <p>If you use Google Sign-In, the app reads your name from Google's response on your device to fill in the setup form. That response is not sent to us.</p>
+
+  <h3>Device features</h3>
+  <p>The app uses vibration for feedback and the device's orientation sensor for the Qibla compass. This sensor data stays on your device.</p>
+
+  <h3>Sharing</h3>
+  <p>We do not sell your data and we do not show ads. Data goes to the third parties above only so that the related feature works. All requests are made over HTTPS.</p>
+
+  <h3>Children</h3>
+  <p>The app is not directed to children under 13, and we do not knowingly collect information from them.</p>
+
+  <h3>Your choices</h3>
+  <p>You can deny or withdraw location permission in your device settings, enter a city manually, skip Google Sign-In, and avoid using the Noor assistant. Because we keep no copy of your data, there is nothing to delete on our side. Uninstalling the app or clearing its data removes what is stored on your device.</p>
+
+  <h3>Changes to this policy</h3>
+  <p>If we change this policy, we will update this page and the date above.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about this policy: <a href="mailto:islemconsole@gmail.com">islemconsole@gmail.com</a></p>
+</section>
+
+<!-- ======================= ARABIC ======================= -->
+<section class="lang" id="ar" lang="ar" dir="rtl">
+  <h2>سياسة الخصوصية</h2>
+  <p class="updated">آخر تحديث: 15 ديسمبر 2026</p>
+
+  <p>تطبيق <strong>المسلم</strong> (Muslim App، معرّف الحزمة <code dir="ltr">com.islem.muslimapp</code>) من تطوير إسلام بادي. توضح هذه السياسة ما يفعله التطبيق بمعلوماتك.</p>
+
+  <div class="summary">
+    <p><strong>باختصار:</strong> لا يوجد حساب لدينا، ولا إعلانات، ولا أدوات تحليلات، ولا نبيع بياناتك. ولا نشغّل خادمًا يحفظ معلوماتك. تبقى إعداداتك وتقدّمك على جهازك. بعض الميزات تتصل بخدمات خارجية مباشرة من جهازك، كما هو مبيّن أدناه.</p>
+  </div>
+
+  <h3>المعلومات المخزّنة على جهازك</h3>
+  <p>يحفظ التطبيق على جهازك فقط: اسمك وخياراتك الشخصية، ومدينتك وإعدادات الموقع، وعدّادات التسبيح، وعلامة قراءة القرآن، وتقدّمك في الأذكار والصلاة. لا نستلم هذه المعلومات. يؤدي مسح بيانات التطبيق أو حذفه إلى إزالتها.</p>
+
+  <h3>الموقع</h3>
+  <p>إذا سمحتَ بذلك، يستخدم التطبيق موقع جهازك التقريبي أو الدقيق (<code dir="ltr">ACCESS_COARSE_LOCATION</code> / <code dir="ltr">ACCESS_FINE_LOCATION</code>) لحساب مواقيت الصلاة وعرض اتجاه القبلة. تُستخدم إحداثياتك على جهازك، وتُرسل إلى الخدمات المذكورة في الجدول أدناه للحصول على مواقيت الصلاة واسم مدينتك. إن رفضتَ، يمكنك إدخال مدينة يدويًا. وإذا تعذّر موقع الجهاز، قد يقدّر التطبيق منطقتك من عنوان IP عبر الخدمات المذكورة.</p>
+
+  <h3>الخدمات الخارجية التي يتصل بها التطبيق</h3>
+  <p>تستلم هذه الخدمات المعلومات الموضحة عند استخدام الميزة المرتبطة بها، وتعالجها وفق سياسة الخصوصية الخاصة بكل منها.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>الخدمة</th><th>ما تستلمه</th><th>السبب</th></tr></thead>
+      <tbody>
+        <tr><td><span dir="ltr">Aladhan (api.aladhan.com)</span></td><td>إحداثياتك</td><td>مواقيت الصلاة</td></tr>
+        <tr><td><span dir="ltr">timesprayer.com</span></td><td>اسم مدينتك</td><td>مواقيت الصلاة</td></tr>
+        <tr><td><span dir="ltr">OpenStreetMap Nominatim</span></td><td>إحداثياتك، أو اسم مدينة تكتبه</td><td>معرفة اسم مدينتك وتحديد موقع مدينة</td></tr>
+        <tr><td><span dir="ltr">Open-Meteo Geocoding</span></td><td>اسم مدينة تكتبه</td><td>البحث عن المدن</td></tr>
+        <tr><td><span dir="ltr">ipwho.is, ipapi.co</span></td><td>عنوان IP الخاص بك</td><td>تقدير المنطقة عند تعذّر موقع الجهاز</td></tr>
+        <tr><td><span dir="ltr">allorigins.win, codetabs.com</span></td><td>العنوان المطلوب وعنوان IP الخاص بك</td><td>وسيط يُستخدم عند فشل الطلب المباشر</td></tr>
+        <tr><td><span dir="ltr">Google Gemini API</span></td><td>الرسائل التي ترسلها إلى المساعد «نور»</td><td>إنشاء ردود المساعد</td></tr>
+        <tr><td><span dir="ltr">Google Sign-In</span> (اختياري)</td><td>تسجيل دخولك بحساب Google</td><td>تعبئة اسمك أثناء الإعداد</td></tr>
+        <tr><td><span dir="ltr">alquran.cloud, mp3quran.net, cdn.islamic.network</span></td><td>السورة أو القارئ الذي تطلبه، وعنوان IP الخاص بك</td><td>نص القرآن وتلاوته الصوتية</td></tr>
+        <tr><td><span dir="ltr">Google Fonts, jsDelivr</span></td><td>عنوان IP الخاص بك</td><td>الخطوط والمكتبات البرمجية</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>يُرجى عدم كتابة معلومات شخصية حساسة في المساعد «نور»، لأن رسائلك تُرسل إلى Google لإنشاء الرد. ولا نحفظ هذه الرسائل على أي خادم لدينا.</p>
+  <p>إذا استخدمتَ تسجيل الدخول بحساب Google، يقرأ التطبيق اسمك من رد Google على جهازك لتعبئة نموذج الإعداد، ولا يُرسل هذا الرد إلينا.</p>
+
+  <h3>ميزات الجهاز</h3>
+  <p>يستخدم التطبيق الاهتزاز للتنبيه، ومستشعر اتجاه الجهاز لبوصلة القبلة. تبقى بيانات هذا المستشعر على جهازك.</p>
+
+  <h3>المشاركة</h3>
+  <p>لا نبيع بياناتك ولا نعرض إعلانات. تُرسل البيانات إلى الجهات الخارجية المذكورة أعلاه فقط لكي تعمل الميزة المرتبطة بها. وتتم جميع الطلبات عبر HTTPS.</p>
+
+  <h3>الأطفال</h3>
+  <p>التطبيق غير موجّه للأطفال دون سن 13 عامًا، ولا نجمع معلومات منهم عن علم.</p>
+
+  <h3>خياراتك</h3>
+  <p>يمكنك رفض إذن الموقع أو سحبه من إعدادات جهازك، وإدخال المدينة يدويًا، وتجاوز تسجيل الدخول بحساب Google، وعدم استخدام المساعد «نور». ولأننا لا نحتفظ بنسخة من بياناتك، فلا يوجد ما نحذفه من جهتنا. أما حذف التطبيق أو مسح بياناته فيزيل ما هو مخزّن على جهازك.</p>
+
+  <h3>تغييرات السياسة</h3>
+  <p>إذا غيّرنا هذه السياسة فسنحدّث هذه الصفحة والتاريخ أعلاه.</p>
+
+  <h3>التواصل</h3>
+  <p>للاستفسار عن هذه السياسة: <a href="mailto:islemconsole@gmail.com" dir="ltr">islemconsole@gmail.com</a></p>
+</section>
+
+</main>
+
+<footer>© 2026 Islem Badi · Muslim App · تطبيق المسلم</footer>
+
 </body>
 </html>
